@@ -3,6 +3,11 @@
     "tracker@ai-availability-tracker.local": {
       "updates": [
         {
+          "version": "0.3.6",
+          "update_link": "https://balaganeshkumar.github.io/ai-tracker-updates/ai-availability-tracker-0.3.6.xpi",
+          "update_hash": "sha256:08567f03d0c80cfa488441276142213a3d502a1d25ac59c707caf41ec468aea5"
+        },
+        {
           "version": "0.3.5",
           "update_link": "https://balaganeshkumar.github.io/ai-tracker-updates/ai-availability-tracker-0.3.5.xpi",
           "update_hash": "sha256:500107e2ad059de40bb12e664745d5d082889b9acd3ae3d5df5845ee664f8ea3"
